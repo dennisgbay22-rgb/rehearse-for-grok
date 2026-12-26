@@ -2,7 +2,7 @@
 
 **Let Grok finish the whole job. Then decide if it happened.**
 
-Files, database, web requests, email: every change waits on one page. Nothing is real until you say yes.
+A plugin for Grok Build. Files, database, web requests, email: every change waits on one page. Nothing is real until you say yes.
 
 ![Rehearse's review page, with the changes that Grok made in a rehearsal, waiting for a yes](./review.png)
 
@@ -102,4 +102,4 @@ Rehearse is free for personal and noncommercial use. A company that uses it for 
 - **Questions and ideas:** the [discussions](https://github.com/dennisgbay22-rgb/rehearse/discussions).
 - **A security problem:** please tell us [in private](https://github.com/dennisgbay22-rgb/rehearse/blob/main/SECURITY.md).
 
-Made by Dennis Norman Brown. Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Each paid plan comes with a [commercial licence](COMMERCIAL.md).
+Made by Dennis Norman Brown. Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Each paid plan comes with a [commercial licence](COMMERCIAL.md). Grok and Grok Build are trademarks of SpaceXSI, which has no part in Rehearse.
