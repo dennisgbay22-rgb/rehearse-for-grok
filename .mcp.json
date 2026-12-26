@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "rehearse": {
+      "command": "python3",
+      "args": [
+        "${GROK_PLUGIN_ROOT}/start.py"
+      ],
+      "env": {
+        "REHEARSE_HOME": "${REHEARSE_HOME:-}",
+        "BROWSER": "${BROWSER:-}",
+        "DISPLAY": "${DISPLAY:-}",
+        "WAYLAND_DISPLAY": "${WAYLAND_DISPLAY:-}",
+        "XAUTHORITY": "${XAUTHORITY:-}",
+        "XDG_RUNTIME_DIR": "${XDG_RUNTIME_DIR:-}",
+        "DBUS_SESSION_BUS_ADDRESS": "${DBUS_SESSION_BUS_ADDRESS:-}",
+        "HTTPS_PROXY": "${HTTPS_PROXY:-}",
+        "HTTP_PROXY": "${HTTP_PROXY:-}",
+        "NO_PROXY": "${NO_PROXY:-}",
+        "https_proxy": "${https_proxy:-}",
+        "http_proxy": "${http_proxy:-}",
+        "no_proxy": "${no_proxy:-}",
+        "SSL_CERT_FILE": "${SSL_CERT_FILE:-}"
+      }
+    }
+  }
+}

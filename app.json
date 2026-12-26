@@ -1,0 +1,45 @@
+{
+  "name": "grok",
+  "app": "Grok Build",
+  "ai": "Grok",
+  "do": "/rehearse:{}",
+  "tool": "rehearse__(\\w+)",
+  "tools": "rehearse__{}",
+  "hooks": "Type /hooks in Grok Build, and switch on the ones of Rehearse",
+  "reads": [
+    "read_file"
+  ],
+  "may": [
+    "GetMcpTools",
+    "ask_user_question",
+    "enter_plan_mode",
+    "exit_plan_mode",
+    "get_command_or_subagent_output",
+    "grep",
+    "list_dir",
+    "scheduler_list",
+    "search_tool",
+    "todo_write",
+    "web_fetch",
+    "web_search"
+  ],
+  "starts": "Rehearse this job for the user, from beginning to end.",
+  "ends": "The user has ended the rehearsal in this conversation.",
+  "page": "https://dennisgbay22-rgb.github.io/rehearse/grok.html",
+  "handed": [
+    "REHEARSE_HOME",
+    "BROWSER",
+    "DISPLAY",
+    "WAYLAND_DISPLAY",
+    "XAUTHORITY",
+    "XDG_RUNTIME_DIR",
+    "DBUS_SESSION_BUS_ADDRESS",
+    "HTTPS_PROXY",
+    "HTTP_PROXY",
+    "NO_PROXY",
+    "https_proxy",
+    "http_proxy",
+    "no_proxy",
+    "SSL_CERT_FILE"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "rehearse",
+  "version": "0.3.13",
+  "description": "Let Grok finish the whole job. Then decide if it happened. Files, database, web requests and email: every change waits on one page until you say yes.",
+  "author": {
+    "name": "Dennis Norman Brown",
+    "email": "dennisgbay22@gmail.com",
+    "url": "https://dennisgbay22-rgb.github.io/rehearse/"
+  },
+  "homepage": "https://dennisgbay22-rgb.github.io/rehearse/grok.html",
+  "repository": "https://github.com/dennisgbay22-rgb/rehearse-for-grok",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "approval",
+    "review",
+    "dry-run",
+    "human-in-the-loop",
+    "agent-safety"
+  ]
+}

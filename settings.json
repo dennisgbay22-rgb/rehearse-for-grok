@@ -1,0 +1,91 @@
+[
+  {
+    "name": "licence_key",
+    "title": "Licence key",
+    "description": "Only for a paid plan (Pro, Team or Enterprise). Leave it empty on the free plan.",
+    "sensitive": true
+  },
+  {
+    "name": "page",
+    "title": "When a rehearsal is done",
+    "description": "Whether the review page opens in your browser by itself, or waits until you ask for it.",
+    "options": [
+      "Open the review page",
+      "Wait until I type /rehearse:review"
+    ],
+    "default": "Open the review page"
+  },
+  {
+    "name": "database",
+    "title": "Database",
+    "description": "A database whose changes wait for your approval too: the path of a SQLite file, or a postgres:// address (Pro plan and up). Leave it empty if your jobs need no database.",
+    "sensitive": true
+  },
+  {
+    "name": "servers",
+    "title": "Other tools",
+    "description": "A JSON file with MCP servers, in the mcpServers format. A rehearsal can then use their tools, and what they would change waits for your approval too."
+  },
+  {
+    "name": "smtp_host",
+    "title": "Mail server",
+    "description": "Sends the emails that you approve. Such as smtp.gmail.com, or smtp.example.com:465 for another port than 587. Without it, emails can be rehearsed but not sent."
+  },
+  {
+    "name": "smtp_user",
+    "title": "Mail user name",
+    "description": "The user name for that mail server, usually your email address."
+  },
+  {
+    "name": "smtp_password",
+    "title": "Mail password",
+    "description": "The password for that mail server. Use an app password if your provider has them.",
+    "sensitive": true
+  },
+  {
+    "name": "smtp_from",
+    "title": "Sender",
+    "description": "Who the emails come from, such as Ada Lee <ada@example.com>. Empty: the mail user name."
+  },
+  {
+    "name": "alerts",
+    "title": "Alerts",
+    "description": "An address that hears when changes wait for you: a topic of the free ntfy app, for your phone (Pro plan and up), or a webhook of Slack, Microsoft Teams or another service (Team plan and up). For more than one, put a space between them.",
+    "sensitive": true
+  },
+  {
+    "name": "budget",
+    "title": "Budget",
+    "description": "How much all the agents on this computer may really do together, such as email=20/day, web=100/day (Pro plan and up)."
+  },
+  {
+    "name": "rules",
+    "title": "Rules",
+    "description": "A JSON file with rules, for example that small refunds go ahead and large ones wait (Pro plan and up)."
+  },
+  {
+    "name": "programs",
+    "title": "Programs and tests",
+    "description": "Whether Grok may run programs and tests in a rehearsal, in a walled-off copy of the project. What they change waits on the review page like everything else.",
+    "options": [
+      "Grok may run them in a copy",
+      "Never run programs"
+    ],
+    "default": "Grok may run them in a copy"
+  },
+  {
+    "name": "tests",
+    "title": "Tests that must pass",
+    "description": "A command, such as npm test. When you say yes, Rehearse first runs it on exactly the changes that you have ticked, and nothing happens if it fails (Pro plan and up)."
+  },
+  {
+    "name": "wait",
+    "title": "Time to change your mind",
+    "description": "Such as 10m. What can't be taken back, such as an email, waits that long after you said yes, and you can still stop it. The rest happens at once (Team plan and up)."
+  },
+  {
+    "name": "websites",
+    "title": "Websites for programs",
+    "description": "Programs in a rehearsal have no internet, except for the websites named here, such as registry.npmjs.org, pypi.org. What a program does there is real at once (Pro plan and up)."
+  }
+]
