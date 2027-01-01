@@ -28,6 +28,8 @@ Leave your desk while Grok works. When something waits, your phone rings. Read i
 
 Pair your phone once: press **On your phone** on the review page, and point the phone's camera at the code (or copy the code over). Both show the same number, and you press **Yes, it's my phone**. After that, leave Grok Build open and go. Nobody on the way can read along, or say yes for you. It comes with the Pro plan. With Team, more than one phone can ring, and the first answer counts.
 
+If a yes has to be yours alone, press **Fingerprint or face** on the page, on the computer or on the phone. From then on your device asks for your finger, your face or its PIN each time, and signs exactly what you ticked. This comes with the Pro plan too.
+
 ## Install
 
 In a terminal:
@@ -90,11 +92,11 @@ None of them is needed to start. Type `/rehearse:settings`: they open in your br
 - **Tests that must pass:** a command, such as `npm test`. When you say yes, it runs once more on exactly the changes that you ticked, and nothing happens if it fails (Pro plan and up).
 - **Time to change your mind:** such as `10m`, up to a day. What can't be taken back, such as an email, waits that long after you said yes, and the page has a button that still stops it. The rest happens at once (Team plan and up).
 - **Websites for programs:** programs in a rehearsal have no internet, except for the websites named here, such as `registry.npmjs.org`. What a program does there is real at once (Pro plan and up).
-- **Rules:** a file that says, for example, that small refunds go ahead, large ones wait and dropped tables are blocked (Pro plan and up). [How to write one](https://github.com/dennisgbay22-rgb/rehearse#rules). Keep it outside the folder that Grok works in, so that only you change it.
+- **Rules:** a file that says, for example, that small refunds go ahead, large ones wait, dropped tables are blocked, and which tables and websites Grok may read (Pro plan and up). It can also name your company's own policy in OPA or Cedar (Team plan and up). [How to write one](https://github.com/dennisgbay22-rgb/rehearse#rules). Keep it outside the folder that Grok works in, so that only you change it.
 
 ## Free and paid
 
-Rehearse is free for personal and noncommercial use. A company that uses it for its business needs a plan after [trying it](TRIAL.md) for up to 31 days, and plans add more: approving from your phone, programs and tests without a limit, tests that must pass before anything happens, Postgres, rules and a budget for all your agents with Pro, and more than one phone, time to change your mind, undo, a second opinion from an AI of your own and alerts in Slack or Teams with Team. Without a plan, programs run 5 times a day. The review page shows how many runs are left, and when they're used up, only programs wait until midnight. One plan covers Rehearse everywhere, with the same key: in this plugin, in other AI apps and on GitHub. The [plans and prices](https://dennisgbay22-rgb.github.io/rehearse/grok.html#plans) are on the plugin's page. Each paid plan can start with a 14-day free trial.
+Rehearse is free for personal and noncommercial use. A company that uses it for its business needs a plan after [trying it](TRIAL.md) for up to 31 days, and plans add more: approving from your phone and with your fingerprint or face, programs and tests without a limit, tests that must pass before anything happens, Postgres, rules, limits on what may be read and a budget for all your agents with Pro, and more than one phone, time to change your mind, undo, a second opinion from an AI of your own, your company's own policies in OPA or Cedar, and alerts in Slack or Teams with Team. Without a plan, programs run 5 times a day. The review page shows how many runs are left, and when they're used up, only programs wait until midnight. One plan covers Rehearse everywhere, with the same key: in this plugin, in other AI apps and on GitHub. The [plans and prices](https://dennisgbay22-rgb.github.io/rehearse/grok.html#plans) are on the plugin's page. Each paid plan can start with a 14-day free trial.
 
 ## Help
 

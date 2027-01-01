@@ -61,7 +61,7 @@
   {
     "name": "rules",
     "title": "Rules",
-    "description": "A JSON file with rules, for example that small refunds go ahead and large ones wait (Pro plan and up)."
+    "description": "A JSON file with rules, for example that small refunds go ahead, large ones wait, and which tables and websites may be read (Pro plan and up)."
   },
   {
     "name": "programs",
